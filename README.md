@@ -56,7 +56,11 @@ the project's production domain. Set `SITE_URL` (for example `https://fiber.exam
 
 [![CC BY-NC-SA 4.0](static/cc-by-nc-sa.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-This site is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the full text is in
-[LICENSE](LICENSE). The Fiber name and logo aren't covered by it, and neither is the Creative Commons badge.
+- **Code samples** are under the [MIT License](LICENSE-MIT), so you can paste them anywhere, work included. That means
+  everything in `samples/` and every snippet shown on the pages, including the tables in `src/lib/sections.js`.
+- **Everything else** (text, diagrams, design and site code) is under
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the full text is in [LICENSE](LICENSE).
+
+The Fiber name and logo aren't covered by either, and neither is the Creative Commons badge.
 
 [A Boxing Octopus Creative Project](https://boxingoctop.us)

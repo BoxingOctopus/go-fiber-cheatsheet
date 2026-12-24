@@ -63,11 +63,14 @@
 				<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a>.
 			</p>
 			<p class="mt-2 max-w-none">
-				The Fiber name and logo belong to the <a href="https://github.com/gofiber" target="_blank" rel="noopener">Fiber project</a>. They aren’t covered by the site’s license. This is an unofficial fan reference.
+				The Fiber name and logo belong to the <a href="https://github.com/gofiber" target="_blank" rel="noopener">Fiber project</a>. They aren’t covered by the site’s licenses. This is an unofficial fan reference.
 			</p>
-			<a class="mt-4 inline-block" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">
-				<img src="/cc-by-nc-sa.svg" width="120" height="42" alt="Creative Commons BY-NC-SA 4.0 license" />
-			</a>
+			<div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+				<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">
+					<img src="/cc-by-nc-sa.svg" width="120" height="42" alt="Creative Commons BY-NC-SA 4.0 license" />
+				</a>
+				<a href="/license-mit.txt" target="_blank" rel="license">Code samples: MIT</a>
+			</div>
 		</Footer>
 	</div>
 </ThemeProvider>
