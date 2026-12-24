@@ -1,0 +1,11 @@
+{
+	"urls": ["/files", "/files/logo", "/files/css/site.css"],
+	"rows": [
+		{ "pattern": "/files", "match": [true, false, false] },
+		{ "pattern": "/files/:name", "match": [false, true, false] },
+		{ "pattern": "/files/:name?", "match": [true, true, false] },
+		{ "pattern": "/files/*", "match": [true, true, true] },
+		{ "pattern": "/files/+", "match": [false, true, true] },
+		{ "pattern": "/files/:id<int>", "match": [false, false, false] }
+	]
+}
