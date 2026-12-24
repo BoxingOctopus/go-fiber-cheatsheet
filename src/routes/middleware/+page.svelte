@@ -27,7 +27,7 @@
 <Seo title="Middleware" description="How Fiber v3 middleware runs, how to write your own, a sensible stack, and every built-in middleware with what it's for." />
 
 <PageHead title="Middleware">Code that wraps your handlers. It runs on the way in, and again on the way out.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="order" title="How It Runs">

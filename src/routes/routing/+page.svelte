@@ -35,7 +35,7 @@
 <Seo title="Routing" description="Fiber v3 routing: methods, parameters, wildcards, constraints, groups, sub-apps, named routes and net/http handlers." />
 
 <PageHead title="Routing">How a URL finds your handler, and why it sometimes finds the wrong one.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="anatomy" title="Anatomy of a Route" wide>

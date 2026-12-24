@@ -24,7 +24,7 @@
 <Seo title="Data & Errors" description="Bind and validate request data in Fiber v3, send every kind of response, and handle errors in one place." />
 
 <PageHead title="Data & Errors">Getting data in, sending answers out, and what to do when either goes wrong.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="body" title="Bind the Body">

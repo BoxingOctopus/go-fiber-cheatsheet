@@ -23,7 +23,7 @@
 <Seo title="Production" description="Run Fiber v3 in production: context memory rules, timeouts, graceful shutdown, health checks, proxies, TLS, prefork and Docker." />
 
 <PageHead title="Production">The settings and surprises between “works on my machine” and a quiet pager.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="borrowed" title="Borrowed Memory">
