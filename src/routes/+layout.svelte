@@ -64,7 +64,9 @@
 				Written for Fiber {fiberVersion}. For the full story, read the <a href="https://docs.gofiber.io" target="_blank" rel="noopener">official docs</a>.
 			</p>
 			<p class="mt-2 max-w-none">
-				A <a href="https://boxingoctop.us" target="_blank" rel="noopener">Boxing Octopus Creative</a> Project. Copyright {year} All rights reserved.
+				A <a href="https://boxingoctop.us" target="_blank" rel="noopener">Boxing Octopus Creative</a> Project. © {year} Boxing Octopus Creative. All rights reserved.
+			</p>
+			<p class="mt-2 max-w-none">
 				The Fiber name and logo belong to the <a href="https://github.com/gofiber" target="_blank" rel="noopener">Fiber project</a>. This is an unofficial fan reference.
 			</p>
 		</Footer>
