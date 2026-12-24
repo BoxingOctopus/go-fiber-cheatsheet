@@ -60,15 +60,13 @@ curl localhost:3000/hi/Ada
 </div>
 
 <StickyBar>
-	<div class="wrap">
-		<FilterInput bind:value={query} placeholder="Filter, e.g. cookie, json, timeout" label="Filter the tables" count={term ? `${count} of ${total}` : `${total} snippets`} />
-		<SectionLinks {links} />
-	</div>
+	<FilterInput bind:value={query} placeholder="Filter, e.g. cookie, json, timeout" label="Filter the tables" count={term ? `${count} of ${total}` : `${total} snippets`} />
+	<SectionLinks {links} />
 </StickyBar>
 
 <div class="wrap">
 	{#each shown as s (s.id)}
-		<section id={s.id} class="grid gap-3 pt-9">
+		<section class="section" id={s.id}>
 			<h2>{s.title}</h2>
 			{#if s.intro}<p class="text-muted">{@html s.intro}</p>{/if}
 			<RefTable rows={s.rows} />
@@ -77,7 +75,7 @@ curl localhost:3000/hi/Ada
 		<p class="py-12 text-muted">Nothing matches “{query}”. Try a shorter word.</p>
 	{/each}
 
-	<section id="ecosystem" class="grid gap-3 pt-12">
+	<section class="section" id="ecosystem">
 		<h2>What Lives Where</h2>
 		<p class="text-muted">All official, all under <a href="https://github.com/gofiber" target="_blank" rel="noopener">github.com/gofiber</a>.</p>
 		<Ecosystem />

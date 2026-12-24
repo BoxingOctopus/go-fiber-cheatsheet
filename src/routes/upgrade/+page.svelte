@@ -20,7 +20,7 @@ go vet ./... && go test ./...`;
 <Seo title="v2 to v3" description="Upgrade from Fiber v2 to v3: the migration tool, every common rename side by side, and the changes that won't show up as compile errors." />
 
 <PageHead title="v2 to v3">The old way next to the new way. Also handy when a tutorial is from 2023.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="tool" title="Let the Tool Do It">

@@ -32,10 +32,10 @@
 				<path class="post {p.back ? 'alt' : ''}" d="M{p.x + 10} 168 h{W} l-10 40 h-{W} z" />
 				<text class="name" x={p.x + W / 2} y="194" text-anchor="middle">{p.back ?? p.name}</text>
 				{#each p.in as line, n (line)}
-					<text class="note" x={p.x + W / 2} y={80 - (p.in.length - 1 - n) * 21} text-anchor="middle">{line}</text>
+					<text class="aside" x={p.x + W / 2} y={80 - (p.in.length - 1 - n) * 21} text-anchor="middle">{line}</text>
 				{/each}
 				{#each p.out as line, n (line)}
-					<text class="note" x={p.x + W / 2} y={234 + n * 21} text-anchor="middle">{line}</text>
+					<text class="aside" x={p.x + W / 2} y={234 + n * 21} text-anchor="middle">{line}</text>
 				{/each}
 			</g>
 		{/each}
@@ -55,7 +55,7 @@
 	.post { fill: #007a9c; }
 	.post.alt { fill: #a8442a; }
 	.name { font: italic 800 21px var(--font-display); fill: #fff; }
-	.note { font: 500 16px var(--font-sans); fill: #bfd2e4; }
+	.aside { font: 500 16px var(--font-sans); fill: #bfd2e4; }
 	.lane { font: 600 17px var(--font-sans); fill: #7fdcf5; }
 	@keyframes run { from { stroke-dashoffset: 9; } to { stroke-dashoffset: -91; } }
 	@media (prefers-reduced-motion: reduce) { .pulse { stroke-dasharray: none; } }

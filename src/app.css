@@ -2,6 +2,8 @@
    The look comes from the logo: three slanted cyan bars and a heavy italic wordmark on navy.
    --slant is the logo's lean, reused for every angled edge on the site. */
 @import 'tailwindcss';
+/* The layout every cheat sheet site shares. In a layer, so Flowbite's utility classes override it. */
+@import './skeleton.css' layer(components);
 @source '../node_modules/flowbite-svelte/dist';
 
 /* Dark mode follows the site's theme toggle (data-theme on <html>), or the system setting
@@ -60,6 +62,18 @@
 }
 
 :root {
+  /* Shape and type, read by skeleton.css. The colours it reads are below. */
+  --radius: 8px;
+  --h1-font: italic 800 clamp(35px, 6vw, 60px)/1.02 var(--font-display);
+  --h1-track: -0.015em;
+  --h2-font: italic 800 28px/1.15 var(--font-display);
+  --focus: var(--fiber);
+  --nav-bg: var(--navy);
+  --nav-fg: #ffffff;
+  --slab: #0b1b33;
+  --slab-fg: #d7e5f3;
+  --code-bg: var(--chip);
+
   --slant: -14deg;
   --fiber: #00acd7; /* the logo cyan: shapes only, too light for text on white */
   --navy: #0b1b33;
@@ -96,15 +110,10 @@
 @layer base {
   html { color-scheme: light; scroll-behavior: smooth; }
   [hidden] { display: none !important; }
-  body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; overflow-x: clip; }
-  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
-  h1 { font-weight: 800; font-style: italic; font-size: clamp(34px, 6vw, 60px); line-height: 1.02; letter-spacing: -0.015em; }
-  h2 { font-weight: 800; font-style: italic; font-size: clamp(25px, 3.4vw, 32px); line-height: 1.12; }
-  h3 { font-weight: 700; font-size: 19px; line-height: 1.25; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); overflow-x: clip; }
   p { max-width: 68ch; }
   a { color: var(--accent); text-underline-offset: 3px; }
   a:not([class]) { text-decoration: underline; }
-  :focus-visible { outline: 3px solid var(--fiber); outline-offset: 2px; }
   code { font-family: var(--font-mono); font-size: 0.87em; font-variant-ligatures: none; }
   pre code { font-size: 1em; }
   :not(pre) > code { background: var(--chip); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
@@ -116,23 +125,15 @@
 }
 
 @layer components {
-  .wrap { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: max(20px, env(safe-area-inset-left, 0px)) max(20px, env(safe-area-inset-right, 0px)); }
-
   /* Navy band behind the nav and page title, with speed lines trailing off to the right. */
   .band { position: relative; background: var(--navy); color: #fff; overflow: clip; isolation: isolate; }
   .band a:not([class]) { color: #7fdcf5; }
   .band :not(pre) > code { background: #1a355a; color: #d9f4fc; }
+  .brand img { height: 60px; margin: -12px 0 -12px -4px; }
   .band .lede { color: var(--navy-muted); max-width: 58ch; font-size: 18px; }
   .speed { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
   .speed i { position: absolute; height: 10px; transform: skewX(var(--slant)); transform-origin: left; background: linear-gradient(90deg, var(--fiber), transparent); opacity: var(--o, 0.35); }
   @media (max-width: 900px) { .speed { display: none; } }
-
-  /* Search bar and section links stick together (src/lib/StickyBar.svelte). */
-  .sticky-bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 1px solid var(--rule); }
-  .toc { display: flex; flex-wrap: wrap; gap: 6px; padding-block: 10px; }
-  @media (max-width: 760px) {
-    .sticky-bar .toc { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
-  }
 
   section { scroll-margin-top: calc(var(--sticky-h, 70px) + 8px); min-width: 0; }
 
@@ -188,8 +189,8 @@
   .fig svg .t-bad { fill: var(--bad); }
   .fig svg .t-good { fill: var(--good); }
 
-  /* Code tokens. Code panels are navy in both themes. */
-  .code { color: #d7e5f3; }
+  /* Code panels are navy in both themes, buttons included. */
+  .panel { --surface: #0b1b33; --rule: #1c3558; --fg: #d7e5f3; --muted: #a3bad1; --code-bg: #1a355a; }
   .tk-kw { color: #ff9e80; }
   .tk-fn { color: #6fd9f5; }
   .tk-str { color: #a9e5a0; }

@@ -32,7 +32,7 @@ events.addEventListener('tick', (e) => {
 <Seo title="Recipes" description="Working Fiber v3 recipes: a REST API with tests, JWT, sessions, API keys, Redis, WebSocket, server-sent events, templates and the HTTP client." />
 
 <PageHead title="Recipes">Whole pieces you can lift: an API, logins, live updates, pages, and the tests.</PageHead>
-<StickyBar><div class="wrap"><SectionLinks {links} /></div></StickyBar>
+<StickyBar><SectionLinks {links} /></StickyBar>
 
 <div class="wrap">
 	<Topic id="crud" title="A Small REST API">
