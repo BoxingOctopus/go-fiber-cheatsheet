@@ -52,4 +52,4 @@ Import the repo into Vercel. It detects SvelteKit, runs `npm run build`, and ser
 Canonical URLs, Open Graph tags, `robots.txt` and the sitemap need the site's absolute address. On Vercel it comes from
 the project's production domain. Set `SITE_URL` (for example `https://fiber.example.com`) to pin a custom one.
 
-A [Boxing Octopus Creative](https://boxingoctop.us) Project.
+[A Boxing Octopus Creative Project](https://boxingoctop.us)
