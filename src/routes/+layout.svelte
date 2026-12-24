@@ -69,7 +69,7 @@
 				<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">
 					<img src="/cc-by-nc-sa.svg" width="120" height="42" alt="Creative Commons BY-NC-SA 4.0 license" />
 				</a>
-				<a href="/license-mit.txt" target="_blank" rel="license">Code samples: MIT</a>
+				<a href="/LICENSE-MIT.txt" target="_blank" rel="license">Code samples: MIT</a>
 			</div>
 		</Footer>
 	</div>
