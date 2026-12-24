@@ -5,7 +5,6 @@
 	import '@fontsource-variable/jetbrains-mono/wght.css';
 	import '../app.css';
 	import { page } from '$app/state';
-	import { onMount } from 'svelte';
 	import { ThemeProvider, Navbar, NavBrand, Button, Dropdown, DropdownItem, Footer } from 'flowbite-svelte';
 	import { Menu, X } from '@lucide/svelte';
 	import ThemeToggle from '#lib/ThemeToggle.svelte';
@@ -14,10 +13,6 @@
 
 	let { children } = $props();
 	let menuOpen = $state(false);
-
-	// Prerendered with the build year, then corrected in the browser so it's always the current year.
-	let year = $state(new Date().getFullYear());
-	onMount(() => (year = new Date().getFullYear()));
 
 	let here = $derived(page.url.pathname.replace(/\/$/, '') || '/');
 </script>
@@ -64,11 +59,15 @@
 				Written for Fiber {fiberVersion}. For the full story, read the <a href="https://docs.gofiber.io" target="_blank" rel="noopener">official docs</a>.
 			</p>
 			<p class="mt-2 max-w-none">
-				<a href="https://boxingoctop.us" target="_blank" rel="noopener">A Boxing Octopus Creative Project</a>. © {year} Boxing Octopus Creative. All rights reserved.
+				<a href="https://boxingoctop.us" target="_blank" rel="noopener">A Boxing Octopus Creative Project</a>, licensed under
+				<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">CC BY-NC-SA 4.0</a>.
 			</p>
 			<p class="mt-2 max-w-none">
-				The Fiber name and logo belong to the <a href="https://github.com/gofiber" target="_blank" rel="noopener">Fiber project</a>. This is an unofficial fan reference.
+				The Fiber name and logo belong to the <a href="https://github.com/gofiber" target="_blank" rel="noopener">Fiber project</a>. They aren’t covered by the site’s license. This is an unofficial fan reference.
 			</p>
+			<a class="mt-4 inline-block" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener">
+				<img src="/cc-by-nc-sa.svg" width="120" height="42" alt="Creative Commons BY-NC-SA 4.0 license" />
+			</a>
 		</Footer>
 	</div>
 </ThemeProvider>
