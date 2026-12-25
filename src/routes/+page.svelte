@@ -1,4 +1,5 @@
 <script>
+	import About from '#lib/About.svelte';
 	import Seo from '#lib/Seo.svelte';
 	import StickyBar from '#lib/StickyBar.svelte';
 	import FilterInput from '#lib/FilterInput.svelte';
@@ -7,6 +8,7 @@
 	import RefTable from '#lib/RefTable.svelte';
 	import Lifecycle from '#lib/diagrams/Lifecycle.svelte';
 	import Ecosystem from '#lib/diagrams/Ecosystem.svelte';
+	import { about } from '#lib/about.js';
 	import { sections } from '#lib/sections.js';
 	import { fiberVersion } from '#lib/site.js';
 	import hello from '#samples/hello/main.go?raw';
@@ -23,7 +25,7 @@
 	);
 	let count = $derived(shown.reduce((n, s) => n + s.rows.length, 0));
 
-	const links = /** @type {Array<[string, string]>} */ (sections.map((s) => [s.id, s.title]));
+	const links = /** @type {Array<[string, string]>} */ ([['what-and-why', 'What & Why'], ...sections.map((s) => [s.id, s.title])]);
 	const run = `go mod init example.com/hello
 go get github.com/gofiber/fiber/v3
 go run .
@@ -48,6 +50,11 @@ curl localhost:3000/hi/Ada
 </header>
 
 <div class="wrap">
+	<section class="section" id="what-and-why">
+		<h2>{about.title}</h2>
+		<About />
+	</section>
+
 	<section id="hello" class="grid gap-x-11 gap-y-4 py-10 min-[940px]:grid-cols-[8fr_5fr]">
 		<h2 class="min-[940px]:col-span-2">Hello, Fiber</h2>
 		<CodeBlock code={hello} title="main.go" />
